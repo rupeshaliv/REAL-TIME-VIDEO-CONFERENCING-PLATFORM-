@@ -1,0 +1,11 @@
+This JavaScript code handles WebRTC peer-to-peer communication for real-time video calls, chats, and screen sharing between two users. The code initializes a peer connection using the PeerJS library, allowing users to join a WebRTC session via unique peer IDs. 
+
+Key functionalities include:
+
+- **Peer Connection**: Users input a name to generate a unique peer ID, which initializes a connection to the signaling server. Peer events like `open`, `connection`, `call`, and `error` are handled.
+- **Video and Audio Calls**: Users can initiate or receive video/audio calls using `getUserMedia()` to access their devices' media streams. Calls can be muted, and the connection can be ended via control buttons.
+- **Chat Functionality**: A text chat feature is integrated, allowing peers to exchange messages during a call. Messages are displayed both locally and remotely.
+- **Screen Sharing**: Users can share their screen during a call using `getDisplayMedia()`, with the option to switch between video and screen sharing.
+- **Error Handling**: The code includes robust error handling for invalid IDs, network issues, and unsupported browsers.
+
+The interface is updated dynamically to enable or disable controls depending on connection status, and users can clear chat history or disconnect from the call.
